@@ -14,8 +14,10 @@ excerpt: His guitar is strung with ork sinew and forged from vibrating boneplate
 
 gear:
   Guitars:
-    - title: Kiesel › Vader
-      url: https://kieselguitars.com/series/guitar/vader
+    - title: Kiesel › O2
+      url: https://kieselguitars.com/series/guitar/o2
+    # - title: Kiesel › Vader
+    #   url: https://kieselguitars.com/series/guitar/vader
     - title: Kiesel › Zeus
       url: https://kieselguitars.com/series/guitar/z2
     # - title: Kiesel › Kyber Headless
