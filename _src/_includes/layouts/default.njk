@@ -1,6 +1,6 @@
 {%- from 'macro.heading.njk' import heading -%}
 {%- set domain -%}{{ site.meta.url | replace('.rocks/', '.rocks') }}{%- endset -%}
-{%- set pageTitle -%}{{ title +' :: '+ site.meta.title if title else site.meta.title }}{%- endset -%}
+{%- set pageTitle -%}{{ title + site.meta.separator + site.meta.title if title else site.meta.title }}{%- endset -%}
 {%- set headingTitle -%}{{ title if title else site.meta.title }}{%- endset -%}
 {%- set headingSubtitle -%}{{ subtitle if subtitle else site.meta.description }}{%- endset -%}
 {%- set noise -%}.bg-noise{background-image:url({{ '/' | url }}_assets/img/bg-cracked.png), url({{ '/' | url }}_assets/img/bg-chalk.png), url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 4' width='4' height='4'><rect x='0' y='0' width='2' height='2' fill='rgba(255,255,255,.02)'></rect></svg>");}{%- endset -%}

@@ -4,6 +4,7 @@ meta:
   url: https://goblingang.rocks/
   author: Craig Erskine
   author_url: https://craigerskine.com
+  separator: ' 👹 '
 
 info:
   - title: 'CSS: Twind'
